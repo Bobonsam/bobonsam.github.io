@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.delobby27.kasir",
+    "sha256_cert_fingerprints": ["C0:2D:B1:7C:B6:AD:E9:3C:C0:89:C0:F4:51:46:FE:82:E3:A6:5D:1A:73:9B:AB:84:56:8E:BF:A4:E2:D1:6C:EC"]
+  }
+}]
