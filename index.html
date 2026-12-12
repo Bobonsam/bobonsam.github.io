@@ -738,7 +738,7 @@
      caption sejajar. Area kosong di sisi foto diisi blur-fill (salinan foto
      yang sama, diperbesar & di-blur lembut) — bukan hitam polos lagi. */
   .work-gallery img{width:100%;aspect-ratio:3/4;object-fit:contain;background:transparent;position:relative;z-index:1;display:block}
-  .work-gallery figcaption{padding:10px 14px;font-size:13.5px;font-weight:600;color:var(--muted);margin-top:auto}
+  .work-gallery figcaption{padding:10px 14px;font-size:13.5px;font-weight:600;color:var(--muted);margin-top:auto;background:var(--surface);border-top:1px solid var(--line-soft);position:relative;z-index:2}
 
   /* ---------- Teknologi ---------- */
   .tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -823,7 +823,7 @@
      dengan contain — tidak ada teks yang kepotong — dan caption sejajar.
      Area kosong di sisi foto diisi blur-fill seperti galeri kurir. */
   .materi img{width:100%;aspect-ratio:4/3;object-fit:contain;background:transparent;position:relative;z-index:1;display:block}
-  .materi figcaption{padding:9px 12px;font-size:12.5px;font-weight:600;color:var(--muted);margin-top:auto}
+  .materi figcaption{padding:9px 12px;font-size:12.5px;font-weight:600;color:var(--muted);margin-top:auto;background:var(--surface);border-top:1px solid var(--line-soft);position:relative;z-index:2}
 
   /* ---------- Layanan ---------- */
   .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -1078,6 +1078,9 @@
   .work-gallery .p3d-frame>img,.materi .p3d-frame>img,.gallery .p3d-frame>img{position:relative;z-index:1;background:transparent}
   .gallery .p3d-frame{border-radius:16px 16px 0 0}
   .gallery figure.p3d figcaption{transform:translateZ(30px);border-radius:0 0 16px 16px}
+  /* Caption kurir & materi ikut diangkat di atas bingkai 3D foto
+     (translateZ 24px) supaya tidak tertindih gambar/blur-fill. */
+  .work-gallery figure.p3d figcaption,.materi figure.p3d figcaption{transform:translateZ(30px);border-radius:0 0 12px 12px}
   .p3d-shine{
     position:absolute;inset:0;z-index:2;pointer-events:none;
     background:linear-gradient(112deg,transparent 32%,rgba(255,255,255,.30) 47%,rgba(216,170,255,.38) 52%,transparent 68%);
@@ -1163,7 +1166,7 @@
     .idcard-swing{animation:none!important}
     html{scroll-behavior:auto}
     *,*::before,*::after{transition:none!important;animation:none!important}
-    .p3d,.p3d-frame,.p3d-shine,.gallery figure.p3d figcaption{transform:none!important}
+    .p3d,.p3d-frame,.p3d-shine,.gallery figure.p3d figcaption,.work-gallery figure.p3d figcaption,.materi figure.p3d figcaption{transform:none!important}
     .p3d,.p3d-frame{box-shadow:none!important}
     .p3d-shine{display:none}
   }
